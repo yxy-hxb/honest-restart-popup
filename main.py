@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 
-LINE = "Restart required to install updates. We'll reopen all 40 tabs. The grant application you just finished will be blank. Your cookie preferences are safe."
+LINE = "Restart required to install updates. We'll reopen all 40 tabs. Your grant application, due in 60 seconds, will be blank. We've expedited your rejection."
 
 
 def main() -> None:
